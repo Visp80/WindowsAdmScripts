@@ -1,0 +1,8 @@
+Get-ADComputer : The term 'Get-ADComputer' is not recognized as the name of a cmdlet, function, script file, or operabl
+e program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ Get-ADComputer -Filter * | Select-Object -ExpandProperty Name
++ ~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-ADComputer:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
